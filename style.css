@@ -2,18 +2,21 @@
     font-family: sans-serif;
 }
 
-.hitler {
+.rp {
     text-align: center;
     text-transform: uppercase;
 }
 
-.pidor {
-    display: inline-block;
-    padding: 80px;
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.block {
     border: 4px solid rgb(231, 231, 231);
-    padding: 50px 50px 50px 50px;
-    margin-left: 50px;
-    margin-top: 50px;
+    padding: 50px;
 }
 .img {
     height: 200px;
